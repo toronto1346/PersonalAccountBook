@@ -46,11 +46,11 @@
 
 ## 5. 프로젝트 파일 구성
 
-- `src/Main.java`
-- `src/Transaction.java`
-- `src/AccountBook.java`
-- `src/FileManager.java`
-- `src/Statistics.java`
+- Main.java
+- Transaction.java
+- AccountBook.java
+- FileManager.java
+- Statistics.java
 - `README.md`
 
 프로그램 실행 후 생성되는 `transactions.csv` 파일에는 거래 내역이 저장된다.
@@ -72,7 +72,8 @@ JDK 22가 설치되어 있어야 한다.
 
 저장소 최상위 폴더에서 다음 명령어로 컴파일한다.
 
-`javac -encoding UTF-8 -d out src/Main.java src/Transaction.java src/AccountBook.java src/FileManager.java src/Statistics.java`
+`javac -encoding UTF-8 *.java
+java Main`
 
 이후 다음 명령어로 실행한다.
 
